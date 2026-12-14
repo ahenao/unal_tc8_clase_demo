@@ -1,0 +1,16 @@
+{
+  "titulo": "Simulacion Oscilador Amortiguado - PINN + Proceso Gaussiano",
+  "curso": "Fisica Computacional e IA (UNAL - Perfil TC8)",
+  "timestamp_utc": "2026-12-14T21:52:04.870541+00:00",
+  "parametros_fisicos": {
+    "m": 1.0,
+    "c": 0.6,
+    "k": 16.0,
+    "seed": 42
+  },
+  "metricas_extrapolacion": {
+    "rmse_extrapolacion_m": 0.1005
+  },
+  "licencia": "MIT",
+  "formato_datos": "CSV UTF-8 con unidades SI"
+}
